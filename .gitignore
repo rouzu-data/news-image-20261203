@@ -1,0 +1,5 @@
+# Local build machinery and previews
+build/
+output/
+kit.tar.gz
+news-image-20261203-kit/
