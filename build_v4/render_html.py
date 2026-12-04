@@ -316,22 +316,8 @@ body{background:#f2ede2;color:#142033;font-family:Arial,Helvetica,sans-serif}
 .kpi.last{border-top-color:#c9a227}
 .kpi .num{font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1;font-weight:700;color:#0f2340;letter-spacing:-1px}
 .kpi .lbl{font-size:13px;line-height:1.02;font-weight:700;letter-spacing:.2px;color:#334155;margin-top:2px;text-transform:uppercase}
-.leads{flex:1;min-height:0;display:grid;grid-template-areas:"h1 h2 h3 ." "a b c d" "e f g h";grid-template-columns:repeat(4,1fr);grid-template-rows:auto auto 1fr;gap:4px}
-.lead{position:relative;min-height:0;background:#fff;border:1px solid #c9d2dc;display:flex;flex-direction:column;overflow:hidden;}
-.leads .lead:nth-child(1){grid-area:h1;}
-.leads .lead:nth-child(2){grid-area:h2;}
-.leads .lead:nth-child(3){grid-area:h3;}
-.leads .lead:nth-child(4){grid-area:a;}
-.leads .lead:nth-child(5){grid-area:b;}
-.leads .lead:nth-child(6){grid-area:c;}
-.leads .lead:nth-child(7){grid-area:d;}
-.leads .lead:nth-child(8){grid-area:e;}
-.leads .lead:nth-child(9){grid-area:f;}
-.leads .lead:nth-child(10){grid-area:g;}
-.leads .lead:nth-child(11){grid-area:h;}
-/* Hero card text enhancements: 18.5px bold headlines, 14.5px high-contrast summaries */
-.leads .lead:nth-child(-n+3) h2{font-size:18.5px;line-height:1.0;letter-spacing:-.3px;color:#0F2340;}
-.leads .lead:nth-child(-n+3) p{font-size:14.5px;line-height:1.1;color:#0B1220;}
+.leads{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:4px}
+.lead{position:relative;min-height:0;background:#fff;border:1px solid #c9d2dc;display:flex;flex-direction:column;overflow:hidden}
 .art{position:relative;flex:none;height:76px;background:#243652;border-bottom:1px solid #c9d2dc}
 .art svg{display:block;width:100%;height:100%}
 .stat{position:absolute;top:4px;right:4px;color:#fff;font-size:14px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border:1px solid #ffffffcc;border-radius:2px;text-transform:uppercase;box-shadow:0 2px 4px #0006}
