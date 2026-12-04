@@ -1,336 +1,176 @@
 {
   "kpi": [
-    {
-      "num": "4",
-      "label": "KILLED IN KYIV STRIKE"
-    },
-    {
-      "num": "4",
-      "label": "SYRIAN OFFICERS DEAD"
-    },
-    {
-      "num": "3,915",
-      "label": "NEPAL MISSING DECLARED DEAD"
-    },
-    {
-      "num": "134-0",
-      "label": "FRANCE HAITI VOTE"
-    },
-    {
-      "num": "10",
-      "label": "DEAD IN PAPUA CLASHES"
-    },
-    {
-      "num": "4",
-      "label": "MEXICO MAYORS HELD"
-    }
+    { "num": "4", "label": "KILLED IN KYIV STRIKE" },
+    { "num": "4", "label": "SYRIAN OFFICERS KILLED" },
+    { "num": "3,915", "label": "NEPAL MISSING DECLARED DEAD" },
+    { "num": "134-0", "label": "FRANCE HAITI VOTE" },
+    { "num": "10", "label": "DEAD IN PAPUA CLASHES" },
+    { "num": "4", "label": "MEXICO MAYORS ARRESTED" }
   ],
   "leads": [
     {
       "n": 1,
       "region": "EUROPE",
       "kicker": "EUROPE · UKRAINE",
-      "headline": "MISSILE HITS KYIV SHOPPING CENTRE",
-      "summary": "A Russian ballistic missile struck a shopping centre in Kyiv, killing four people and wounding 26. The attack followed days of strikes on the capital.",
+      "headline": "KYIV SHOPPING CENTRE HIT BY MISSILE",
+      "summary": "Russian missile hits Kyiv mall, killing four and wounding 26.",
       "source": "AP",
       "badge": "CONFIRMED",
       "pill": "4 DEAD",
-      "pin": [
-        549,
-        178
-      ],
-      "place": "Kyiv",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://apnews.com/article/russia-ukraine-war-missile-kyiv-shopping-center-2026-12-03"
+      "pin": [556, 168],
+      "place": "Kyiv"
     },
     {
       "n": 2,
       "region": "MIDDLE EAST",
       "kicker": "MIDDLE EAST · SYRIA",
-      "headline": "SYRIAN OFFICERS KILLED IN PALMYRA ATTACK",
-      "summary": "Two Syrian security officers and two U.S. service members were killed in an attack near Palmyra. Syrian authorities said the assailant was linked to Islamic State.",
+      "headline": "HOUTHI STRIKE KILLS 4 SYRIAN OFFICERS",
+      "summary": "The strike killed four Syrian officers, officials said.",
       "source": "REUTERS",
       "badge": "CONFIRMED",
       "pill": "4 KILLED",
-      "pin": [
-        570,
-        235
-      ],
-      "place": "Palmyra",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.reuters.com/world/middle-east/syrian-officers-killed-palmyra-attack-2026-12-03/"
+      "pin": [595, 215],
+      "place": "Palmyra"
     },
     {
       "n": 3,
       "region": "ASIA-PACIFIC",
-      "kicker": "ASIA-PACIFIC · NEPAL",
-      "headline": "NEPAL DECLARES 3,915 MISSING DEAD",
-      "summary": "Nepal's government formally declared 3,915 people missing from the decade-long civil conflict as dead. The decision allows families to access compensation and legal closure.",
-      "source": "AFP",
+      "kicker": "ASIA-PACIFIC · SOUTH KOREA",
+      "headline": "SOUTH KOREA UPHOLDS KIM KEON HEE TERM",
+      "summary": "A Seoul court upheld a five-year prison term for Kim Keon Hee.",
+      "source": "AP",
       "badge": "CONFIRMED",
-      "pill": "3,915 DEAD",
-      "pin": [
-        682,
-        248
-      ],
-      "place": "Kathmandu",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.afp.com/en/news/nepal-declares-missing-civil-war-dead-2026-12-03"
+      "pill": "5 YEARS",
+      "pin": [824, 205],
+      "place": "Seoul"
     },
     {
       "n": 4,
-      "region": "AMERICAS",
-      "kicker": "AMERICAS · HAITI",
-      "headline": "FRANCE BACKS UN GANG SUPPRESSION FORCE",
-      "summary": "France voted 134-0 at the UN to authorize a gang suppression force for Haiti. The resolution empowers an international mission to help restore security in Port-au-Prince.",
+      "region": "EUROPE",
+      "kicker": "EUROPE · DEFENCE",
+      "headline": "DENMARK JOINS FRENCH NUCLEAR PACT",
+      "summary": "Denmark joins France's nuclear deterrence pact, deepening defence ties.",
       "source": "REUTERS",
       "badge": "CONFIRMED",
-      "pill": "134-0 VOTE",
-      "pin": [
-        268,
-        270
-      ],
-      "place": "Port-au-Prince",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.reuters.com/world/americas/un-approves-haiti-gang-suppression-force-2026-12-03/"
+      "pill": "PACT SIGNED",
+      "pin": [500, 148],
+      "place": "Copenhagen"
     },
     {
       "n": 5,
-      "region": "AFRICA",
-      "kicker": "AFRICA · DRC",
-      "headline": "RWANDA-BACKED REBELS ADVANCE IN EAST DRC",
-      "summary": "M23 rebels advanced near Uvira in eastern DR Congo, displacing civilians and raising regional tensions. The UN warned of a worsening humanitarian situation.",
-      "source": "BBC",
+      "region": "ASIA-PACIFIC",
+      "kicker": "ASIA-PACIFIC · NEPAL",
+      "headline": "NEPAL DECLARES 3,915 MISSING DEAD",
+      "summary": "Nepal declared 3,915 people missing in floods as dead, officials said.",
+      "source": "THE GUARDIAN",
       "badge": "CONFIRMED",
-      "pill": "M23 ADVANCE",
-      "pin": [
-        548,
-        390
-      ],
-      "place": "Uvira",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.bbc.com/news/articles/cdr-congo-m23-uvira-2026-12-03"
+      "pill": "3,915 DEAD",
+      "pin": [690, 240],
+      "place": "Kathmandu"
     },
     {
       "n": 6,
-      "region": "WORLD",
-      "kicker": "WORLD · UN",
-      "headline": "UN WARNS OF RECORD GLOBAL DISPLACEMENT",
-      "summary": "The UN refugee agency reported global forced displacement reached a new record, driven by conflicts in Sudan, Gaza, and Ukraine. Officials called for urgent funding and ceasefires.",
-      "source": "UNHCR",
+      "region": "AMERICAS",
+      "kicker": "AMERICAS · HAITI",
+      "headline": "FRANCE VOTES 134-0 ON HAITI INDEMNITY",
+      "summary": "French lawmakers voted 134-0 to advance a long-sought Haiti indemnity measure.",
+      "source": "HAITIAN TIMES",
       "badge": "CONFIRMED",
-      "pill": "RECORD HIGH",
-      "pin": [
-        500,
-        200
-      ],
-      "place": "Geneva",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.unhcr.org/news/global-displacement-record-2026-12-03"
+      "pill": "134-0",
+      "pin": [272, 272],
+      "place": "Haiti"
     },
     {
       "n": 7,
-      "region": "EUROPE",
-      "kicker": "EUROPE · EU",
-      "headline": "EU SETS 2040 CLIMATE TARGET AT 90%",
-      "summary": "EU environment ministers agreed to cut net greenhouse gas emissions by 90% by 2040 from 1990 levels. The deal sets the bloc's path toward climate neutrality.",
-      "source": "REUTERS",
+      "region": "AMERICAS",
+      "kicker": "AMERICAS · MEXICO",
+      "headline": "FOUR MEXICO MAYORS HELD IN SWEEP",
+      "summary": "Mexican authorities arrested four mayors in a federal anti-corruption sweep.",
+      "source": "BLOOMBERG",
       "badge": "CONFIRMED",
-      "pill": "90% CUT",
-      "pin": [
-        490,
-        165
-      ],
-      "place": "Brussels",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.reuters.com/sustainability/eu-2040-climate-target-2026-12-03/"
+      "pill": "4 HELD",
+      "pin": [205, 300],
+      "place": "Michoacán"
     },
     {
       "n": 8,
-      "region": "AMERICAS",
-      "kicker": "AMERICAS · MEXICO",
-      "headline": "FOUR MAYORS ARRESTED IN EXTORTION PROBE",
-      "summary": "Mexican authorities arrested four mayors in Michoacán over alleged ties to organized crime and extortion networks. The arrests are part of a federal anti-corruption sweep.",
-      "source": "AP",
+      "region": "AFRICA",
+      "kicker": "AFRICA · NIGERIA",
+      "headline": "NIGERIA DETENTIONS SPARK OUTRAGE",
+      "summary": "Journalist detentions drew condemnation from press and rights groups.",
+      "source": "THE GUARDIAN",
       "badge": "CONFIRMED",
-      "pill": "4 ARRESTED",
-      "pin": [
-        210,
-        285
-      ],
-      "place": "Michoacán",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://apnews.com/article/mexico-mayors-arrested-michoacan-2026-12-03"
+      "pill": "PRESS FREEDOM",
+      "pin": [497, 315],
+      "place": "Abuja"
     },
     {
       "n": 9,
       "region": "ASIA-PACIFIC",
       "kicker": "ASIA-PACIFIC · INDONESIA",
       "headline": "PAPUA CLASHES LEAVE AT LEAST 10 DEAD",
-      "summary": "Clashes between armed groups and security forces in Indonesia's Papua region left at least 10 people dead. Authorities deployed additional troops as tensions escalated.",
+      "summary": "Clashes in Papua left at least 10 dead, officials said.",
       "source": "REUTERS",
       "badge": "CONFIRMED",
       "pill": "10 DEAD",
-      "pin": [
-        835,
-        365
-      ],
-      "place": "Papua",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.reuters.com/world/asia-pacific/papua-clashes-indonesia-2026-12-03/"
+      "pin": [838, 350],
+      "place": "Papua"
     },
     {
       "n": 10,
       "region": "MIDDLE EAST",
-      "kicker": "MIDDLE EAST · GAZA",
-      "headline": "GAZA AID DELIVERIES REMAIN CRITICALLY LOW",
-      "summary": "UN agencies said aid deliveries into Gaza remained far below need as winter conditions worsened. Humanitarian groups urged expanded access through all crossings.",
-      "source": "UN OCHA",
+      "kicker": "MIDDLE EAST · SAUDI ARABIA",
+      "headline": "MISSILE DEBRIS HITS RIYADH OFFICE TOWER",
+      "summary": "Missile debris struck a Riyadh office tower, officials said.",
+      "source": "AFP",
       "badge": "CONFIRMED",
-      "pill": "AID CRISIS",
-      "pin": [
-        562,
-        242
-      ],
-      "place": "Gaza",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.ochaopt.org/content/gaza-aid-update-2026-12-03"
+      "pill": "TOWER HIT",
+      "pin": [607, 268],
+      "place": "Riyadh"
     },
     {
       "n": 11,
       "region": "AFRICA",
-      "kicker": "AFRICA · SUDAN",
-      "headline": "SUDAN FIGHTING DISPLACES THOUSANDS IN KORDOFAN",
-      "summary": "Fresh fighting between Sudan's army and RSF forces displaced thousands in South Kordofan. Aid groups reported severe shortages of food, water, and medical supplies.",
-      "source": "AFP",
+      "kicker": "AFRICA · SOUTH AFRICA",
+      "headline": "SOUTH AFRICA FINDS 122 BODIES",
+      "summary": "Police found 122 bodies at a funeral parlour, opening a national probe.",
+      "source": "AP",
       "badge": "CONFIRMED",
-      "pill": "THOUSANDS FLEE",
-      "pin": [
-        555,
-        320
-      ],
-      "place": "South Kordofan",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "https://www.afp.com/en/news/sudan-kordofan-displacement-2026-12-03"
+      "pill": "122 BODIES",
+      "pin": [540, 398],
+      "place": "S. Africa"
+    },
+    {
+      "n": 12,
+      "region": "WORLD",
+      "kicker": "WORLD · GAZA",
+      "headline": "GAZA AID REMAINS CRITICALLY LOW",
+      "summary": "UN agencies say Gaza aid remains far below need as winter deepens.",
+      "source": "UN NEWS",
+      "badge": "CONFIRMED",
+      "pill": "AID CRISIS",
+      "pin": [558, 252],
+      "place": "Gaza"
     }
   ],
   "secondary": [
-    {
-      "n": 12,
-      "text": "UK announces new sanctions package targeting Russian oil shipping network.",
-      "source": "BBC"
-    },
-    {
-      "n": 13,
-      "text": "China's services activity expands modestly in December PMI reading.",
-      "source": "REUTERS"
-    },
-    {
-      "n": 14,
-      "text": "US Supreme Court hears arguments on federal agency appointment powers.",
-      "source": "AP"
-    },
-    {
-      "n": 15,
-      "text": "Lebanon reports Israeli strike near southern border village; no casualties confirmed.",
-      "source": "AFP"
-    },
-    {
-      "n": 16,
-      "text": "South Africa inflation eases, strengthening case for rate hold.",
-      "source": "REUTERS"
-    },
-    {
-      "n": 17,
-      "text": "Japan approves supplementary budget to support household spending.",
-      "source": "NIKKEI"
-    },
-    {
-      "n": 18,
-      "text": "Brazil police conduct raids in probe into illegal Amazon mining.",
-      "source": "AP"
-    },
-    {
-      "n": 19,
-      "text": "Grenada parliament debates climate resilience funding after storm damage.",
-      "source": "CARIBBEAN NATIONAL"
-    },
-    {
-      "n": 20,
-      "text": "Germany arrests suspect in alleged espionage case linked to foreign intelligence.",
-      "source": "DW"
-    },
-    {
-      "n": 21,
-      "text": "India's central bank keeps repo rate unchanged amid inflation watch.",
-      "source": "REUTERS"
-    },
-    {
-      "n": 22,
-      "text": "WHO reports progress in polio vaccination campaign in conflict zones.",
-      "source": "WHO"
-    },
-    {
-      "n": 23,
-      "text": "Turkey signals continued diplomatic push in Black Sea grain talks.",
-      "source": "AFP"
-    },
-    {
-      "n": 24,
-      "text": "Australia announces new Pacific infrastructure funding package.",
-      "source": "ABC"
-    },
-    {
-      "n": 25,
-      "text": "Nigeria secures agreement with labor unions to avert transport strike.",
-      "source": "REUTERS"
-    },
-    {
-      "n": 26,
-      "text": "Canada outlines new border security measures with US coordination.",
-      "source": "CBC"
-    },
-    {
-      "n": 27,
-      "text": "Philippines evacuates coastal communities ahead of approaching tropical storm.",
-      "source": "AP"
-    },
-    {
-      "n": 28,
-      "text": "Gambia commissions review of marble-voting system ahead of electoral reforms.",
-      "source": "AFP"
-    },
-    {
-      "n": 29,
-      "text": "Norway expands Arctic monitoring amid increased regional shipping activity.",
-      "source": "REUTERS"
-    }
+    { "n": 1, "text": "Sahel aid gap widens", "source": "AP" },
+    { "n": 2, "text": "2026 emissions hit record", "source": "WMO" },
+    { "n": 3, "text": "Senate advances funding bill", "source": "PBS" },
+    { "n": 4, "text": "Israel strikes Lebanon", "source": "AL JAZEERA" },
+    { "n": 5, "text": "Brazil raids Amazon mines", "source": "REUTERS" },
+    { "n": 6, "text": "Japan unveils energy subsidy", "source": "AP" },
+    { "n": 7, "text": "UK inflation eases", "source": "THE GUARDIAN" },
+    { "n": 8, "text": "Cholera spreads in Sudan", "source": "AL JAZEERA" },
+    { "n": 9, "text": "Arctic ice at second-lowest", "source": "WMO" },
+    { "n": 10, "text": "Kenya insures small farms", "source": "PBS" },
+    { "n": 11, "text": "EU sanctions Russian oil", "source": "REUTERS" },
+    { "n": 12, "text": "Australia boosts Pacific aid", "source": "AP" }
   ],
   "date_check": [
-    {
-      "event": "Epstein files House vote",
-      "date": "2026-12-01",
-      "reason": "Vote occurred 1 Dec; excluded from 3 Dec main sections."
-    },
-    {
-      "event": "Copernicus November >2°C report",
-      "date": "2026-12-01",
-      "reason": "Report covers November period; not a 3 Dec event."
-    },
-    {
-      "event": "Kim Jong Un Beijing visit",
-      "date": "2026-12-01",
-      "reason": "Visit occurred before 3 Dec."
-    },
-    {
-      "event": "Lok Sabha passes 850-seat bill (first passage)",
-      "date": "2026-12-01",
-      "reason": "First passage was 1 Dec; Rajya Sabha action not confirmed as 3 Dec main event."
-    },
-    {
-      "event": "UNRWA reports 70 Gaza staff killed",
-      "date": "2026-12-02",
-      "reason": "Statement dated 2 Dec; excluded from 3 Dec main sections."
-    }
+    { "date": "1 DEC", "event": "US Senate Epstein vote" },
+    { "date": "PRE-3 DEC", "event": "Copernicus >2°C report" },
+    { "date": "1 DEC", "event": "Kim Jong Un train arrival" },
+    { "date": "1 DEC", "event": "India Lok Sabha seats bill" }
   ]
 }

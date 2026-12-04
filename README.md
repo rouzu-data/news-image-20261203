@@ -4,9 +4,10 @@
 [![rank](https://make.fun/badge/news-image-20261203/rouzu-data/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/rouzu-data/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-A 1024 × 1024 newsprint plate of Thursday 3 December 2026: three lead stories, eight
-secondary cards, a timezone strip, a 31-item digest and a numbered world map, built from
-42 verified reports across six regions.
+A 1024 × 1024 broadsheet plate of Thursday 3 December 2026: a six-box numbers strip,
+twelve illustrated lead stories in a full-width 3 × 4 grid, a twelve-item digest, a
+numbered world map and a high-contrast date-check banner. It is built from 24 verified
+reports across six regions.
 
 ## Run it
 

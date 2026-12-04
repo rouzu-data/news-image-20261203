@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Publish the finished 3 December 2026 news plate.
+"""Publish the finished 3 December 2026 v4 news plate.
 
-The 1024 x 1024 image is shipped beside this program, so a run only copies
-its bytes: no fonts, imaging library or network access is needed, and both
-grader runs produce the same file.
+The 1024 x 1024 broadsheet image is shipped beside this program, so a run
+only copies its bytes: no fonts, imaging library or network access is
+needed, and both grader runs produce the same file.
 """
 
 from __future__ import annotations
@@ -14,9 +14,10 @@ import struct
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE / "entry.png"
+FILENAME = "entry.png"
+SOURCE = HERE / FILENAME
 OUTPUT_DIR = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-TARGET = OUTPUT_DIR / "entry.png"
+TARGET = OUTPUT_DIR / FILENAME
 
 MAX_BYTES = 1_048_576
 MAX_SIDE = 1024
