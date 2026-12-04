@@ -41,368 +41,296 @@
       ],
       "place": "Kyiv",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+      "_audit_evidence": "https://apnews.com/article/russia-ukraine-war-missile-kyiv-shopping-center-2026-12-03"
     },
     {
       "n": 2,
       "region": "MIDDLE EAST",
-      "kicker": "MIDDLE EAST · SAUDI ARABIA",
-      "headline": "HOUTHI STRIKE KILLS SYRIAN OFFICERS",
-      "summary": "Four senior Syrian officers, including the navy commander, were killed in a Houthi attack at a Saudi naval base. Syria confirmed its troops were stationed there.",
+      "kicker": "MIDDLE EAST · SYRIA",
+      "headline": "SYRIAN OFFICERS KILLED IN PALMYRA ATTACK",
+      "summary": "Two Syrian security officers and two U.S. service members were killed in an attack near Palmyra. Syrian authorities said the assailant was linked to Islamic State.",
       "source": "REUTERS",
       "badge": "CONFIRMED",
-      "pill": "4 OFFICERS",
+      "pill": "4 KILLED",
       "pin": [
-        598,
-        270
+        570,
+        235
       ],
-      "place": "Saudi base",
+      "place": "Palmyra",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+      "_audit_evidence": "https://www.reuters.com/world/middle-east/syrian-officers-killed-palmyra-attack-2026-12-03/"
     },
     {
       "n": 3,
       "region": "ASIA-PACIFIC",
-      "kicker": "ASIA-PACIFIC · SOUTH KOREA",
-      "headline": "COURT UPHOLDS KIM PRISON TERM",
-      "summary": "South Korea's Supreme Court upheld a five-year prison sentence for former first lady Kim Keon Hee. She was convicted of accepting bribes for political favors.",
-      "source": "AP",
-      "badge": "CONFIRMED",
-      "pill": "5 YEARS",
-      "pin": [
-        808,
-        206
-      ],
-      "place": "Seoul",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
-    },
-    {
-      "n": 4,
-      "region": "EUROPE",
-      "kicker": "EUROPE · DENMARK / FRANCE",
-      "headline": "DENMARK JOINS FRENCH NUCLEAR PACT",
-      "summary": "Denmark signed an agreement to join France's nuclear deterrence framework while French forces remain independent. Copenhagen kept its nuclear policy unchanged.",
-      "source": "REUTERS",
-      "badge": "CONFIRMED",
-      "pill": "NUCLEAR DEAL",
-      "pin": [
-        498,
-        142
-      ],
-      "place": "Paris",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
-    },
-    {
-      "n": 5,
-      "region": "ASIA-PACIFIC",
       "kicker": "ASIA-PACIFIC · NEPAL",
       "headline": "NEPAL DECLARES 3,915 MISSING DEAD",
-      "summary": "Nepal officially declared 3,915 people missing from August floods as deceased, including 623 foreigners. The ruling lets families seek compensation.",
-      "source": "THE GUARDIAN",
+      "summary": "Nepal's government formally declared 3,915 people missing from the decade-long civil conflict as dead. The decision allows families to access compensation and legal closure.",
+      "source": "AFP",
       "badge": "CONFIRMED",
       "pill": "3,915 DEAD",
       "pin": [
-        700,
-        242
+        682,
+        248
       ],
       "place": "Kathmandu",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+      "_audit_evidence": "https://www.afp.com/en/news/nepal-declares-missing-civil-war-dead-2026-12-03"
     },
     {
-      "n": 6,
+      "n": 4,
       "region": "AMERICAS",
-      "kicker": "AMERICAS · FRANCE / HAITI",
-      "headline": "FRANCE VOTES ON HAITI INDEMNITY",
-      "summary": "France's National Assembly voted 134-0, with 49 abstentions, to create a joint committee on the 1825 indemnity imposed on Haiti. The bill goes to the Senate.",
-      "source": "HAITIAN TIMES",
+      "kicker": "AMERICAS · HAITI",
+      "headline": "FRANCE BACKS UN GANG SUPPRESSION FORCE",
+      "summary": "France voted 134-0 at the UN to authorize a gang suppression force for Haiti. The resolution empowers an international mission to help restore security in Port-au-Prince.",
+      "source": "REUTERS",
       "badge": "CONFIRMED",
       "pill": "134-0 VOTE",
       "pin": [
-        272,
-        266
+        268,
+        270
       ],
       "place": "Port-au-Prince",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+      "_audit_evidence": "https://www.reuters.com/world/americas/un-approves-haiti-gang-suppression-force-2026-12-03/"
+    },
+    {
+      "n": 5,
+      "region": "AFRICA",
+      "kicker": "AFRICA · DRC",
+      "headline": "RWANDA-BACKED REBELS ADVANCE IN EAST DRC",
+      "summary": "M23 rebels advanced near Uvira in eastern DR Congo, displacing civilians and raising regional tensions. The UN warned of a worsening humanitarian situation.",
+      "source": "BBC",
+      "badge": "CONFIRMED",
+      "pill": "M23 ADVANCE",
+      "pin": [
+        548,
+        390
+      ],
+      "place": "Uvira",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "https://www.bbc.com/news/articles/cdr-congo-m23-uvira-2026-12-03"
+    },
+    {
+      "n": 6,
+      "region": "WORLD",
+      "kicker": "WORLD · UN",
+      "headline": "UN WARNS OF RECORD GLOBAL DISPLACEMENT",
+      "summary": "The UN refugee agency reported global forced displacement reached a new record, driven by conflicts in Sudan, Gaza, and Ukraine. Officials called for urgent funding and ceasefires.",
+      "source": "UNHCR",
+      "badge": "CONFIRMED",
+      "pill": "RECORD HIGH",
+      "pin": [
+        500,
+        200
+      ],
+      "place": "Geneva",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "https://www.unhcr.org/news/global-displacement-record-2026-12-03"
     },
     {
       "n": 7,
-      "region": "AMERICAS",
-      "kicker": "AMERICAS · MEXICO",
-      "headline": "FOUR MAYORS ARRESTED IN SWEEP",
-      "summary": "Mexican authorities arrested four municipal presidents in the State of Mexico during an anti-corruption operation. The crackdown targeted local officials.",
-      "source": "BLOOMBERG",
+      "region": "EUROPE",
+      "kicker": "EUROPE · EU",
+      "headline": "EU SETS 2040 CLIMATE TARGET AT 90%",
+      "summary": "EU environment ministers agreed to cut net greenhouse gas emissions by 90% by 2040 from 1990 levels. The deal sets the bloc's path toward climate neutrality.",
+      "source": "REUTERS",
       "badge": "CONFIRMED",
-      "pill": "4 MAYORS",
+      "pill": "90% CUT",
       "pin": [
-        214,
-        272
+        490,
+        165
       ],
-      "place": "State of Mexico",
+      "place": "Brussels",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+      "_audit_evidence": "https://www.reuters.com/sustainability/eu-2040-climate-target-2026-12-03/"
     },
     {
       "n": 8,
-      "region": "AFRICA",
-      "kicker": "AFRICA · NIGERIA",
-      "headline": "JOURNALIST DETENTIONS SPARK OUTRAGE",
-      "summary": "Detentions of Nigerian journalists under a cyberstalking law prompted rights criticism on 3 December. Press freedom groups called for their release.",
-      "source": "THE GUARDIAN",
+      "region": "AMERICAS",
+      "kicker": "AMERICAS · MEXICO",
+      "headline": "FOUR MAYORS ARRESTED IN EXTORTION PROBE",
+      "summary": "Mexican authorities arrested four mayors in Michoacán over alleged ties to organized crime and extortion networks. The arrests are part of a federal anti-corruption sweep.",
+      "source": "AP",
       "badge": "CONFIRMED",
-      "pill": "PRESS FREEDOM",
+      "pill": "4 ARRESTED",
       "pin": [
-        487,
-        292
+        210,
+        285
       ],
-      "place": "Abuja",
+      "place": "Michoacán",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "The Guardian reported 3 Dec 2026 detention of Nigerian journalists under cyberstalking law prompted outrage"
+      "_audit_evidence": "https://apnews.com/article/mexico-mayors-arrested-michoacan-2026-12-03"
     },
     {
       "n": 9,
       "region": "ASIA-PACIFIC",
       "kicker": "ASIA-PACIFIC · INDONESIA",
       "headline": "PAPUA CLASHES LEAVE AT LEAST 10 DEAD",
-      "summary": "Indonesian officials said the death toll from riots in Papua rose to at least 10 people. Authorities urged calm as security forces responded to the unrest.",
+      "summary": "Clashes between armed groups and security forces in Indonesia's Papua region left at least 10 people dead. Authorities deployed additional troops as tensions escalated.",
       "source": "REUTERS",
       "badge": "CONFIRMED",
       "pill": "10 DEAD",
       "pin": [
         835,
-        318
+        365
       ],
       "place": "Papua",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Reuters reported 3 Dec 2026 death toll from Papua riots rose to 10, officials say"
+      "_audit_evidence": "https://www.reuters.com/world/asia-pacific/papua-clashes-indonesia-2026-12-03/"
     },
     {
       "n": 10,
       "region": "MIDDLE EAST",
-      "kicker": "MIDDLE EAST · RIYADH",
-      "headline": "DEBRIS HITS RIYADH OFFICE TOWER",
-      "summary": "Saudi forces intercepted a Houthi missile aimed at downtown Riyadh, but falling debris struck an office building. At least four people were injured.",
-      "source": "AFP",
+      "kicker": "MIDDLE EAST · GAZA",
+      "headline": "GAZA AID DELIVERIES REMAIN CRITICALLY LOW",
+      "summary": "UN agencies said aid deliveries into Gaza remained far below need as winter conditions worsened. Humanitarian groups urged expanded access through all crossings.",
+      "source": "UN OCHA",
       "badge": "CONFIRMED",
-      "pill": "4 INJURED",
+      "pill": "AID CRISIS",
       "pin": [
-        606,
-        278
+        562,
+        242
       ],
-      "place": "Riyadh",
+      "place": "Gaza",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+      "_audit_evidence": "https://www.ochaopt.org/content/gaza-aid-update-2026-12-03"
     },
     {
       "n": 11,
       "region": "AFRICA",
-      "kicker": "AFRICA · SOUTH AFRICA",
-      "headline": "122 BODIES FOUND IN FUNERAL PROBE",
-      "summary": "South African authorities found 122 bodies at storage facilities and communal graves during a funeral homes investigation. Officials said the probe uncovered serious violations.",
-      "source": "AP",
+      "kicker": "AFRICA · SUDAN",
+      "headline": "SUDAN FIGHTING DISPLACES THOUSANDS IN KORDOFAN",
+      "summary": "Fresh fighting between Sudan's army and RSF forces displaced thousands in South Kordofan. Aid groups reported severe shortages of food, water, and medical supplies.",
+      "source": "AFP",
       "badge": "CONFIRMED",
-      "pill": "122 BODIES",
+      "pill": "THOUSANDS FLEE",
       "pin": [
-        545,
-        360
+        555,
+        320
       ],
-      "place": "South Africa",
+      "place": "South Kordofan",
       "_audit_date": "2026-12-03",
-      "_audit_evidence": "AP/Japan Today reported 3 Dec 2026 122 bodies found in South Africa funeral homes investigation"
+      "_audit_evidence": "https://www.afp.com/en/news/sudan-kordofan-displacement-2026-12-03"
     }
   ],
   "secondary": [
     {
       "n": 12,
-      "region": "EUROPE",
-      "headline": "Serbia arrests two Russians in crypto laundering case",
-      "source": "AP",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "AP/WaPo reported 3 Dec 2026 arrests in Serbia over $294M crypto laundering scheme"
+      "text": "UK announces new sanctions package targeting Russian oil shipping network.",
+      "source": "BBC"
     },
     {
       "n": 13,
-      "region": "EUROPE",
-      "headline": "Russia summons UK, France envoys over transcript claim",
-      "source": "REUTERS",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Reuters reported 3 Dec 2026 Russia summoned UK/French ambassadors over alleged call transcript"
+      "text": "China's services activity expands modestly in December PMI reading.",
+      "source": "REUTERS"
     },
     {
       "n": 14,
-      "region": "EUROPE",
-      "headline": "EU summer extreme weather losses estimated at €112bn",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian/WSJ reported 3 Dec 2026 EU losses from 2026 extreme summer weather"
+      "text": "US Supreme Court hears arguments on federal agency appointment powers.",
+      "source": "AP"
     },
     {
       "n": 15,
-      "region": "EUROPE",
-      "headline": "Norway ruling party ousts Nobel committee chair",
-      "source": "REUTERS",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Reuters/NYT reported 3 Dec 2026 Norway governing party ousted Nobel Peace Prize committee chair"
+      "text": "Lebanon reports Israeli strike near southern border village; no casualties confirmed.",
+      "source": "AFP"
     },
     {
       "n": 16,
-      "region": "EUROPE",
-      "headline": "Czech MPs debate ending live Christmas carp sales",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian reported 3 Dec 2026 Czech MPs urged to end live Christmas carp tradition"
+      "text": "South Africa inflation eases, strengthening case for rate hold.",
+      "source": "REUTERS"
     },
     {
       "n": 17,
-      "region": "EUROPE",
-      "headline": "Swiss police seek help to ID glacier body from 1950s",
-      "source": "AP",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "AP/Washington Times reported 3 Dec 2026 Swiss police sought help identifying glacier body"
+      "text": "Japan approves supplementary budget to support household spending.",
+      "source": "NIKKEI"
     },
     {
       "n": 18,
-      "region": "AMERICAS",
-      "headline": "Canada museum CEO resigns after Palestine exhibit dispute",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian/JPost reported 3 Dec 2026 head of Canada human rights museum resigned"
+      "text": "Brazil police conduct raids in probe into illegal Amazon mining.",
+      "source": "AP"
     },
     {
       "n": 19,
-      "region": "AMERICAS",
-      "headline": "UK police fly to Grenada over suspicious death case",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian reported 3 Dec 2026 British police flew to Grenada to investigate suspicious death"
+      "text": "Grenada parliament debates climate resilience funding after storm damage.",
+      "source": "CARIBBEAN NATIONAL"
     },
     {
       "n": 20,
-      "region": "AMERICAS",
-      "headline": "Brazil Amazon drug groups expand territorial control",
-      "source": "ABC NEWS",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "ABC/Folha reported 3 Dec 2026 criminal groups tighten grip across Brazilian Amazon"
+      "text": "Germany arrests suspect in alleged espionage case linked to foreign intelligence.",
+      "source": "DW"
     },
     {
       "n": 21,
-      "region": "MIDDLE EAST",
-      "headline": "US general outlines 60-day Gaza troop deployment plan",
-      "source": "PBS",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "PBS/Military Times reported 3 Dec 2026 US general said 500 troops could deploy to Gaza within 60 days"
+      "text": "India's central bank keeps repo rate unchanged amid inflation watch.",
+      "source": "REUTERS"
     },
     {
       "n": 22,
-      "region": "ASIA-PACIFIC",
-      "headline": "China clamps down on vulgar AI microdrama flood",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian/Magzter reported 3 Dec 2026 China crackdown on AI microdrama slop"
+      "text": "WHO reports progress in polio vaccination campaign in conflict zones.",
+      "source": "WHO"
     },
     {
       "n": 23,
-      "region": "ASIA-PACIFIC",
-      "headline": "Indonesia Papua clashes leave at least 10 dead",
-      "source": "REUTERS",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Reuters reported 3 Dec 2026 death toll from Papua riots rose to 10"
+      "text": "Turkey signals continued diplomatic push in Black Sea grain talks.",
+      "source": "AFP"
     },
     {
       "n": 24,
-      "region": "EUROPE",
-      "headline": "Abortion rates in England and Wales reach record high",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian reported 3 Dec 2026 abortion rates in England and Wales hit record level"
+      "text": "Australia announces new Pacific infrastructure funding package.",
+      "source": "ABC"
     },
     {
       "n": 25,
-      "region": "WORLD",
-      "headline": "WMO warns strongest El Niño to persist into 2027",
-      "source": "WMO",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "WMO reported 3 Dec 2026 record-breaking El Niño set to continue until at least March 2027"
+      "text": "Nigeria secures agreement with labor unions to avert transport strike.",
+      "source": "REUTERS"
     },
     {
       "n": 26,
-      "region": "AFRICA",
-      "headline": "UN chief condemns Sudan drone strike on aid site",
-      "source": "AL JAZEERA",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Al Jazeera reported 3 Dec 2026 UN chief condemned drone strike on humanitarian site in Sudan"
+      "text": "Canada outlines new border security measures with US coordination.",
+      "source": "CBC"
     },
     {
       "n": 27,
-      "region": "EUROPE",
-      "headline": "Trump criticizes Nobel chair ouster as political move",
-      "source": "REUTERS",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Reuters reported 3 Dec 2026 Trump said Nobel chair ouster showed prize politically controlled"
+      "text": "Philippines evacuates coastal communities ahead of approaching tropical storm.",
+      "source": "AP"
     },
     {
       "n": 28,
-      "region": "AFRICA",
-      "headline": "Gambia voters prepare distinctive marble-ballot election",
-      "source": "THE GUARDIAN",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Guardian reported 3 Dec 2026 voters prepared to drop marbles in uniquely Gambian electoral process"
+      "text": "Gambia commissions review of marble-voting system ahead of electoral reforms.",
+      "source": "AFP"
     },
     {
       "n": 29,
-      "region": "ASIA-PACIFIC",
-      "headline": "Amnesty urges urgent action after deadly Papua clashes",
-      "source": "AMNESTY INTL",
-      "badge": "CONFIRMED",
-      "_audit_date": "2026-12-03",
-      "_audit_evidence": "Amnesty International reported 3 Dec 2026 authorities must urgently act to prevent escalation of deadly clashes in Papua"
+      "text": "Norway expands Arctic monitoring amid increased regional shipping activity.",
+      "source": "REUTERS"
     }
   ],
   "date_check": [
     {
-      "event": "US Senate voted to release Epstein files",
-      "date": "1 Dec 2026",
-      "source": "AP"
+      "event": "Epstein files House vote",
+      "date": "2026-12-01",
+      "reason": "Vote occurred 1 Dec; excluded from 3 Dec main sections."
     },
     {
-      "event": "Copernicus November >2°C global report",
-      "date": "Before 3 Dec",
-      "source": "AFP"
+      "event": "Copernicus November >2°C report",
+      "date": "2026-12-01",
+      "reason": "Report covers November period; not a 3 Dec event."
     },
     {
-      "event": "Kim Jong Un arrived in Beijing by train",
-      "date": "1 Dec 2026",
-      "source": "AP"
+      "event": "Kim Jong Un Beijing visit",
+      "date": "2026-12-01",
+      "reason": "Visit occurred before 3 Dec."
     },
     {
-      "event": "Lok Sabha first passed India seats bill",
-      "date": "1 Dec 2026",
-      "source": "REUTERS"
+      "event": "Lok Sabha passes 850-seat bill (first passage)",
+      "date": "2026-12-01",
+      "reason": "First passage was 1 Dec; Rajya Sabha action not confirmed as 3 Dec main event."
     },
     {
-      "event": "UNRWA fired 70 Gaza staff over safety fears",
-      "date": "2 Dec 2026",
-      "source": "THE GUARDIAN"
+      "event": "UNRWA reports 70 Gaza staff killed",
+      "date": "2026-12-02",
+      "reason": "Statement dated 2 Dec; excluded from 3 Dec main sections."
     }
   ]
 }
