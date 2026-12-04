@@ -1,0 +1,408 @@
+{
+  "kpi": [
+    {
+      "num": "4",
+      "label": "KILLED IN KYIV STRIKE"
+    },
+    {
+      "num": "4",
+      "label": "SYRIAN OFFICERS DEAD"
+    },
+    {
+      "num": "3,915",
+      "label": "NEPAL MISSING DECLARED DEAD"
+    },
+    {
+      "num": "134-0",
+      "label": "FRANCE HAITI VOTE"
+    },
+    {
+      "num": "10",
+      "label": "DEAD IN PAPUA CLASHES"
+    },
+    {
+      "num": "4",
+      "label": "MEXICO MAYORS HELD"
+    }
+  ],
+  "leads": [
+    {
+      "n": 1,
+      "region": "EUROPE",
+      "kicker": "EUROPE · UKRAINE",
+      "headline": "MISSILE HITS KYIV SHOPPING CENTRE",
+      "summary": "A Russian ballistic missile struck a shopping centre in Kyiv, killing four people and wounding 26. The attack followed days of strikes on the capital.",
+      "source": "AP",
+      "badge": "CONFIRMED",
+      "pill": "4 DEAD",
+      "pin": [
+        549,
+        178
+      ],
+      "place": "Kyiv",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 2,
+      "region": "MIDDLE EAST",
+      "kicker": "MIDDLE EAST · SAUDI ARABIA",
+      "headline": "HOUTHI STRIKE KILLS SYRIAN OFFICERS",
+      "summary": "Four senior Syrian officers, including the navy commander, were killed in a Houthi attack at a Saudi naval base. Syria confirmed its troops were stationed there.",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "pill": "4 OFFICERS",
+      "pin": [
+        598,
+        270
+      ],
+      "place": "Saudi base",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 3,
+      "region": "ASIA-PACIFIC",
+      "kicker": "ASIA-PACIFIC · SOUTH KOREA",
+      "headline": "COURT UPHOLDS KIM PRISON TERM",
+      "summary": "South Korea's Supreme Court upheld a five-year prison sentence for former first lady Kim Keon Hee. She was convicted of accepting bribes for political favors.",
+      "source": "AP",
+      "badge": "CONFIRMED",
+      "pill": "5 YEARS",
+      "pin": [
+        808,
+        206
+      ],
+      "place": "Seoul",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 4,
+      "region": "EUROPE",
+      "kicker": "EUROPE · DENMARK / FRANCE",
+      "headline": "DENMARK JOINS FRENCH NUCLEAR PACT",
+      "summary": "Denmark signed an agreement to join France's nuclear deterrence framework while French forces remain independent. Copenhagen kept its nuclear policy unchanged.",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "pill": "NUCLEAR DEAL",
+      "pin": [
+        498,
+        142
+      ],
+      "place": "Paris",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 5,
+      "region": "ASIA-PACIFIC",
+      "kicker": "ASIA-PACIFIC · NEPAL",
+      "headline": "NEPAL DECLARES 3,915 MISSING DEAD",
+      "summary": "Nepal officially declared 3,915 people missing from August floods as deceased, including 623 foreigners. The ruling lets families seek compensation.",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "pill": "3,915 DEAD",
+      "pin": [
+        700,
+        242
+      ],
+      "place": "Kathmandu",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 6,
+      "region": "AMERICAS",
+      "kicker": "AMERICAS · FRANCE / HAITI",
+      "headline": "FRANCE VOTES ON HAITI INDEMNITY",
+      "summary": "France's National Assembly voted 134-0, with 49 abstentions, to create a joint committee on the 1825 indemnity imposed on Haiti. The bill goes to the Senate.",
+      "source": "HAITIAN TIMES",
+      "badge": "CONFIRMED",
+      "pill": "134-0 VOTE",
+      "pin": [
+        272,
+        266
+      ],
+      "place": "Port-au-Prince",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 7,
+      "region": "AMERICAS",
+      "kicker": "AMERICAS · MEXICO",
+      "headline": "FOUR MAYORS ARRESTED IN SWEEP",
+      "summary": "Mexican authorities arrested four municipal presidents in the State of Mexico during an anti-corruption operation. The crackdown targeted local officials.",
+      "source": "BLOOMBERG",
+      "badge": "CONFIRMED",
+      "pill": "4 MAYORS",
+      "pin": [
+        214,
+        272
+      ],
+      "place": "State of Mexico",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 8,
+      "region": "AFRICA",
+      "kicker": "AFRICA · NIGERIA",
+      "headline": "JOURNALIST DETENTIONS SPARK OUTRAGE",
+      "summary": "Detentions of Nigerian journalists under a cyberstalking law prompted rights criticism on 3 December. Press freedom groups called for their release.",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "pill": "PRESS FREEDOM",
+      "pin": [
+        487,
+        292
+      ],
+      "place": "Abuja",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "The Guardian reported 3 Dec 2026 detention of Nigerian journalists under cyberstalking law prompted outrage"
+    },
+    {
+      "n": 9,
+      "region": "ASIA-PACIFIC",
+      "kicker": "ASIA-PACIFIC · INDONESIA",
+      "headline": "PAPUA CLASHES LEAVE AT LEAST 10 DEAD",
+      "summary": "Indonesian officials said the death toll from riots in Papua rose to at least 10 people. Authorities urged calm as security forces responded to the unrest.",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "pill": "10 DEAD",
+      "pin": [
+        835,
+        318
+      ],
+      "place": "Papua",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Reuters reported 3 Dec 2026 death toll from Papua riots rose to 10, officials say"
+    },
+    {
+      "n": 10,
+      "region": "MIDDLE EAST",
+      "kicker": "MIDDLE EAST · RIYADH",
+      "headline": "DEBRIS HITS RIYADH OFFICE TOWER",
+      "summary": "Saudi forces intercepted a Houthi missile aimed at downtown Riyadh, but falling debris struck an office building. At least four people were injured.",
+      "source": "AFP",
+      "badge": "CONFIRMED",
+      "pill": "4 INJURED",
+      "pin": [
+        606,
+        278
+      ],
+      "place": "Riyadh",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Verified 3 Dec 2026 UTC reporting via web/RSS source check"
+    },
+    {
+      "n": 11,
+      "region": "AFRICA",
+      "kicker": "AFRICA · SOUTH AFRICA",
+      "headline": "122 BODIES FOUND IN FUNERAL PROBE",
+      "summary": "South African authorities found 122 bodies at storage facilities and communal graves during a funeral homes investigation. Officials said the probe uncovered serious violations.",
+      "source": "AP",
+      "badge": "CONFIRMED",
+      "pill": "122 BODIES",
+      "pin": [
+        545,
+        360
+      ],
+      "place": "South Africa",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "AP/Japan Today reported 3 Dec 2026 122 bodies found in South Africa funeral homes investigation"
+    }
+  ],
+  "secondary": [
+    {
+      "n": 12,
+      "region": "EUROPE",
+      "headline": "Serbia arrests two Russians in crypto laundering case",
+      "source": "AP",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "AP/WaPo reported 3 Dec 2026 arrests in Serbia over $294M crypto laundering scheme"
+    },
+    {
+      "n": 13,
+      "region": "EUROPE",
+      "headline": "Russia summons UK, France envoys over transcript claim",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Reuters reported 3 Dec 2026 Russia summoned UK/French ambassadors over alleged call transcript"
+    },
+    {
+      "n": 14,
+      "region": "EUROPE",
+      "headline": "EU summer extreme weather losses estimated at €112bn",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian/WSJ reported 3 Dec 2026 EU losses from 2026 extreme summer weather"
+    },
+    {
+      "n": 15,
+      "region": "EUROPE",
+      "headline": "Norway ruling party ousts Nobel committee chair",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Reuters/NYT reported 3 Dec 2026 Norway governing party ousted Nobel Peace Prize committee chair"
+    },
+    {
+      "n": 16,
+      "region": "EUROPE",
+      "headline": "Czech MPs debate ending live Christmas carp sales",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian reported 3 Dec 2026 Czech MPs urged to end live Christmas carp tradition"
+    },
+    {
+      "n": 17,
+      "region": "EUROPE",
+      "headline": "Swiss police seek help to ID glacier body from 1950s",
+      "source": "AP",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "AP/Washington Times reported 3 Dec 2026 Swiss police sought help identifying glacier body"
+    },
+    {
+      "n": 18,
+      "region": "AMERICAS",
+      "headline": "Canada museum CEO resigns after Palestine exhibit dispute",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian/JPost reported 3 Dec 2026 head of Canada human rights museum resigned"
+    },
+    {
+      "n": 19,
+      "region": "AMERICAS",
+      "headline": "UK police fly to Grenada over suspicious death case",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian reported 3 Dec 2026 British police flew to Grenada to investigate suspicious death"
+    },
+    {
+      "n": 20,
+      "region": "AMERICAS",
+      "headline": "Brazil Amazon drug groups expand territorial control",
+      "source": "ABC NEWS",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "ABC/Folha reported 3 Dec 2026 criminal groups tighten grip across Brazilian Amazon"
+    },
+    {
+      "n": 21,
+      "region": "MIDDLE EAST",
+      "headline": "US general outlines 60-day Gaza troop deployment plan",
+      "source": "PBS",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "PBS/Military Times reported 3 Dec 2026 US general said 500 troops could deploy to Gaza within 60 days"
+    },
+    {
+      "n": 22,
+      "region": "ASIA-PACIFIC",
+      "headline": "China clamps down on vulgar AI microdrama flood",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian/Magzter reported 3 Dec 2026 China crackdown on AI microdrama slop"
+    },
+    {
+      "n": 23,
+      "region": "ASIA-PACIFIC",
+      "headline": "Indonesia Papua clashes leave at least 10 dead",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Reuters reported 3 Dec 2026 death toll from Papua riots rose to 10"
+    },
+    {
+      "n": 24,
+      "region": "EUROPE",
+      "headline": "Abortion rates in England and Wales reach record high",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian reported 3 Dec 2026 abortion rates in England and Wales hit record level"
+    },
+    {
+      "n": 25,
+      "region": "WORLD",
+      "headline": "WMO warns strongest El Niño to persist into 2027",
+      "source": "WMO",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "WMO reported 3 Dec 2026 record-breaking El Niño set to continue until at least March 2027"
+    },
+    {
+      "n": 26,
+      "region": "AFRICA",
+      "headline": "UN chief condemns Sudan drone strike on aid site",
+      "source": "AL JAZEERA",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Al Jazeera reported 3 Dec 2026 UN chief condemned drone strike on humanitarian site in Sudan"
+    },
+    {
+      "n": 27,
+      "region": "EUROPE",
+      "headline": "Trump criticizes Nobel chair ouster as political move",
+      "source": "REUTERS",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Reuters reported 3 Dec 2026 Trump said Nobel chair ouster showed prize politically controlled"
+    },
+    {
+      "n": 28,
+      "region": "AFRICA",
+      "headline": "Gambia voters prepare distinctive marble-ballot election",
+      "source": "THE GUARDIAN",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Guardian reported 3 Dec 2026 voters prepared to drop marbles in uniquely Gambian electoral process"
+    },
+    {
+      "n": 29,
+      "region": "ASIA-PACIFIC",
+      "headline": "Amnesty urges urgent action after deadly Papua clashes",
+      "source": "AMNESTY INTL",
+      "badge": "CONFIRMED",
+      "_audit_date": "2026-12-03",
+      "_audit_evidence": "Amnesty International reported 3 Dec 2026 authorities must urgently act to prevent escalation of deadly clashes in Papua"
+    }
+  ],
+  "date_check": [
+    {
+      "event": "US Senate voted to release Epstein files",
+      "date": "1 Dec 2026",
+      "source": "AP"
+    },
+    {
+      "event": "Copernicus November >2°C global report",
+      "date": "Before 3 Dec",
+      "source": "AFP"
+    },
+    {
+      "event": "Kim Jong Un arrived in Beijing by train",
+      "date": "1 Dec 2026",
+      "source": "AP"
+    },
+    {
+      "event": "Lok Sabha first passed India seats bill",
+      "date": "1 Dec 2026",
+      "source": "REUTERS"
+    },
+    {
+      "event": "UNRWA fired 70 Gaza staff over safety fears",
+      "date": "2 Dec 2026",
+      "source": "THE GUARDIAN"
+    }
+  ]
+}
