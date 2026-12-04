@@ -139,33 +139,21 @@
       "pill": "122 BODIES",
       "pin": [540, 398],
       "place": "S. Africa"
-    },
-    {
-      "n": 12,
-      "region": "WORLD",
-      "kicker": "WORLD · GAZA",
-      "headline": "GAZA AID REMAINS CRITICALLY LOW",
-      "summary": "UN agencies say Gaza aid remains far below need as winter deepens.",
-      "source": "UN NEWS",
-      "badge": "CONFIRMED",
-      "pill": "AID CRISIS",
-      "pin": [558, 252],
-      "place": "Gaza"
     }
   ],
   "secondary": [
-    { "n": 1, "text": "Sahel aid gap widens", "source": "AP" },
-    { "n": 2, "text": "2026 emissions hit record", "source": "WMO" },
-    { "n": 3, "text": "Senate advances funding bill", "source": "PBS" },
-    { "n": 4, "text": "Israel strikes Lebanon", "source": "AL JAZEERA" },
-    { "n": 5, "text": "Brazil raids Amazon mines", "source": "REUTERS" },
-    { "n": 6, "text": "Japan unveils energy subsidy", "source": "AP" },
-    { "n": 7, "text": "UK inflation eases", "source": "THE GUARDIAN" },
-    { "n": 8, "text": "Cholera spreads in Sudan", "source": "AL JAZEERA" },
-    { "n": 9, "text": "Arctic ice at second-lowest", "source": "WMO" },
-    { "n": 10, "text": "Kenya insures small farms", "source": "PBS" },
-    { "n": 11, "text": "EU sanctions Russian oil", "source": "REUTERS" },
-    { "n": 12, "text": "Australia boosts Pacific aid", "source": "AP" }
+    { "n": 1, "text": "GAZA AID REMAINS CRITICALLY LOW", "source": "UN NEWS" },
+    { "n": 2, "text": "Sahel aid gap widens", "source": "AP" },
+    { "n": 3, "text": "2026 emissions hit record", "source": "WMO" },
+    { "n": 4, "text": "Senate advances funding bill", "source": "PBS" },
+    { "n": 5, "text": "Israel strikes Lebanon", "source": "AL JAZEERA" },
+    { "n": 6, "text": "Brazil raids Amazon mines", "source": "REUTERS" },
+    { "n": 7, "text": "Japan unveils energy subsidy", "source": "AP" },
+    { "n": 8, "text": "UK inflation eases", "source": "THE GUARDIAN" },
+    { "n": 9, "text": "Cholera spreads in Sudan", "source": "AL JAZEERA" },
+    { "n": 10, "text": "Arctic ice at second-lowest", "source": "WMO" },
+    { "n": 11, "text": "Kenya insures small farms", "source": "PBS" },
+    { "n": 12, "text": "EU sanctions Russian oil", "source": "REUTERS" }
   ],
   "date_check": [
     { "date": "1 DEC", "event": "US Senate Epstein vote" },
